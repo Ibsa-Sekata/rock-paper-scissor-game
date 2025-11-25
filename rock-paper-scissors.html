@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>rock paper scissor</title>
+        
+        <link rel="stylesheet" href="styles/rock-paper-cissors.css">
+    </head>
+
+    <body>
+        <p class="title">rock paper scissor</p>
+        <button class="games js-rock-button" >✊
+        </button>
+        <button class="games js-paper-button">✋</button>
+
+        <button class="games js-scissor-button">✌️</button>
+        <p class="js-result result"></p>
+        <p >You <span class="js-computer-result"></span> Computer</p>
+        <p class="js-score"></p>
+
+        <button class="resetscore" onclick="
+        
+    score.ties=0;
+    score.wins=0;
+    score.losses=0;
+    localStorage.removeItem('score');
+    updateScoreElement()
+    ">reset score</button>
+    <button class="play-gameButtone" onclick="autoPlay()"> autoPlay</button>
+    
+        <script src="rock-paper-cissors.js"></script>
+    </body>
+
+</html>

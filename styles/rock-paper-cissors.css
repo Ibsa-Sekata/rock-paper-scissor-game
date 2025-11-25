@@ -1,0 +1,34 @@
+
+        body {
+            background-color: rgb(25, 25, 25);
+            color: white;
+            font-family: arial;
+        }
+
+        .title {
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .games{
+            font-size: 50px;
+            padding: 40px;
+            background-color:rgb(25, 25, 25) ;
+            border: solid white ;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        .result{
+            font-weight: bold;
+            font-size: 30px;
+            margin-top: 40px;
+        }
+        .js-computer-result{
+            font-size: 50px;
+        }
+        .js-score{
+            margin-top: 50px;
+        }
+        .resetscore , .play-gameButtone{
+            padding:10px 20px;
+            font-weight: bold;
+        }
